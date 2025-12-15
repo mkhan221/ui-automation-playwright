@@ -1,23 +1,5 @@
-Perfect. This is the **last mile**. What we do now determines whether this looks like a class project or a **production-grade QA portfolio**.
-
-I’ll give you **ready-to-use content** and **exact edits**. No fluff.
-
----
-
-# FINAL POLISH PHASE
-
-## 1. README.md (This Is Non-Negotiable)
-
-Your README is what recruiters read **before** opening code.
-
-Create or replace `README.md` with the following.
-
----
-
-### README.md
-
-````md
 # UI Automation Suite – Sauce Demo (Playwright + TypeScript)
+[![Playwright Tests](https://github.com/mkhan221/ui-automation-playwright/actions/workflows/playwright.yml/badge.svg)](https://github.com/mkhan221/ui-automation-playwright/actions/workflows/playwright.yml)
 
 ## Overview
 This project is a release-ready UI automation test suite built using Playwright and TypeScript.  
